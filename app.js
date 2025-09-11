@@ -22,13 +22,13 @@ else{
     console.log('dont know this user please log out');
 };
 
-console.log (__dirname)
+console.log (__dirname) // path to current directory
 
-console.log(__filename);
+console.log(__filename); //file name
 
-console.log(require);
+console.log(require);  //function to use modules (commonJS)
 
-console.log(module);
+console.log(module); //info about current module (file)
 
-console.log(process);
+console.log(process); //info about env where the program  is being executed.
 
